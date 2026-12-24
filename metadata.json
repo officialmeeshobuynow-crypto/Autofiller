@@ -1,0 +1,6 @@
+{
+  "name": "AutoForm AI - Govt Job & Certificate Form Filler",
+  "description": "AI-powered form filling assistant for CSC centers and Cyber Cafes with Gemini Vision document OCR, candidate profile verification, 1-click official portal autofill bookmarklet, and customer record management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

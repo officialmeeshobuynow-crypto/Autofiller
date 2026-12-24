@@ -1,11 +1,13 @@
-<div align="center">
+# AutoForm AI - Govt Job & Certificate Form Filler
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+AI-powered form filling assistant for CSC centers and Cyber Cafes with Gemini Vision document OCR, candidate profile verification, 1-click official portal autofill bookmarklet, and customer record management.
 
-  <h1>Built with AI Studio</h2>
+## Environment Configuration
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+When deploying this application, ensure the following environment variables are set:
+- `GEMINI_API_KEY`: API key for Gemini models.
+- `OWNER_PASSWORD`: Deploy karte waqt `OWNER_PASSWORD` environment variable set karna zaroori hai (Owner Control Room ke secure server-side access ke liye).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## License Verification
 
-</div>
+All license verification is handled securely on the server (`/api/verify-license`) against issued licenses in `data/issued-licenses.json`. Client-side arbitrary string patterns are strictly prohibited.
